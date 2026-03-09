@@ -1,0 +1,13 @@
+.env
+output/
+tmp/
+db/
+__pycache__/
+venv/
+*.pyc
+*.bak
+.DS_Store
+
+# Ignore real input files (personal data), keep templates
+input/profile.json
+input/cv_base.md
